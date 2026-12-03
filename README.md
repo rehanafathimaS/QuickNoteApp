@@ -59,7 +59,7 @@ npm install
 4. Start the server:
 
 ```bash
-node server.js
+npm start
 ```
 
 5. Open your browser and visit:
@@ -70,6 +70,15 @@ http://localhost:3000
 
 👩‍💻 Developed By
 
-Syed Rehana Fathima S.
+Syed Rehana Fathima S
 
 Full Stack Development Internship Project
+
+
+## Live Demo
+
+You can access the deployed application here:
+
+**Live Application:** https://quicknoteapp-6n72.onrender.com
+
+**GitHub Repository:** https://github.com/rehanafathimaS/QuickNoteApp
